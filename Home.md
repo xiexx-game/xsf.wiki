@@ -2,4 +2,4 @@
 
 Here is a more detailed documentation. I will try to explain the relevant content in a simple and understandable way.
 
-[1、单例的封装](https://github.com/xiexx-game/xsf/wiki/%E5%8D%95%E4%BE%8B)  ([singletons](https://github.com/xiexx-game/xsf/wiki/%E5%8D%95%E4%BE%8B))
+[1、单例的封装](https://github.com/xiexx-game/xsf/wiki/%E5%8D%95%E4%BE%8B)  ([Singletons](https://github.com/xiexx-game/xsf/wiki/%E5%8D%95%E4%BE%8B))
