@@ -2,6 +2,21 @@
 
 The framework encapsulates the log `XSFLog`, the principle of implementation is very simple, is to start a thread, through the lockless queue, the text log is written to a file. There is no particularly advanced function, basically meet the daily use.
 
+`XSFLog`主要是接管了unity的`Debug.Logs`，这样可以方便我们查看移动平台运行时的日志，在Init函数中注册了`UnityEngine.Application.logMessageReceived`，当然你也可以直接调用`Push`函数来写入一条日志。
+
+`XSFLog` mainly took charge of the unity of the `Debug.Logs`, this allows us to view the logs of the mobile platform when it is running. In the Init function registered unity log event `UnityEngine.Application.logMessageReceived`, of course you can also directly call `Push` function to write a log.
+
+```
+public void Init()
+{
+    ...
+    ...
+
+    UnityEngine.Application.logMessageReceived += HandleLog;
+}
+
+```
+
 
 
 同时，我也实现了一个`XSFLogHelper`，用来在运行时方便查看日志（主要是使用Unity GUI来显示运行时日志，也是非常轻量简单的实现）。你可以在你的任意代码中设置`ShowInfo`为`true`来显示帧率和RTT信息以及打开日志的按钮，或者可以直接调用接口`OpenLog`来打开UI日志。
