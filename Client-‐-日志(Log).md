@@ -15,6 +15,19 @@ public void Init()
     UnityEngine.Application.logMessageReceived += HandleLog;
 }
 
+void HandleLog(string logString, string stackTrace, LogType type)
+{
+    if (type == LogType.Log || type == LogType.Warning)
+    {
+        Push(type, logString);
+    }
+    else
+    {
+        Push(type, $"{logString}, trace={stackTrace}");
+    }
+        
+}
+
 ```
 
 
