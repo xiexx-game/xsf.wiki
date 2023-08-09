@@ -30,11 +30,15 @@ void HandleLog(string logString, string stackTrace, LogType type)
 
 ```
 
-
-
 同时，我也实现了一个`XSFLogHelper`，用来在运行时方便查看日志（主要是使用Unity GUI来显示运行时日志，也是非常轻量简单的实现）。你可以在你的任意代码中设置`ShowInfo`为`true`来显示帧率和RTT信息以及打开日志的按钮，或者可以直接调用接口`OpenLog`来打开UI日志。
 
 I also implemented an `XSFLogHelper` to view logs at runtime (mainly using the Unity GUI to display runtime logs, which is also a very lightweight implementation). You can set `ShowInfo` to `true` in any of your code to display frame rate and RTT information and the open log button, or you can call the `OpenLog` directly to open the UI log.
 
-- Assets/Scripts/XSFLogHelper.cs
+在主类`XSF`中，我还封装了三个调试版本日志函数：`DebugLog`、`DebugWarning`、`DebugError`，他们是依赖宏`XSF_DEBUG`，我们可以在Editor下开启这个宏，而在发布中关闭这个宏即可屏蔽一些不想要在发布版本中的日志。
+
+In the main `XSF` class, I also encapsulate three debug version log functions: `DebugLog`, `DebugWarning`, `DebugError`, they are dependent on the macro `XSF_DEBUG`, we can open this macro in the Editor, and close this macro in the release to shield some of the logs that do not want to be in the release version.
+
+- Assets/XSF/XSF.cs
 - Assets/XSF/XSFLog.cs
+- Assets/Scripts/XSFLogHelper.cs
+
