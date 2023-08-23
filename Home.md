@@ -8,3 +8,4 @@ Here is a more detailed documentation. I will try to explain the relevant conten
 - [日志(Log)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E6%97%A5%E5%BF%97(Log))
 - [Unity3D协程(Coroutine)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-Unity3D%E5%8D%8F%E7%A8%8B(Coroutine))
 - [事件系统(Event System)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E4%BA%8B%E4%BB%B6%E7%B3%BB%E7%BB%9F(Event-System))
+- [资源管理(Assets Management)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86(Assets-Management))
