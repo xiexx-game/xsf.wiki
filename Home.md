@@ -32,7 +32,7 @@
 
 Here is a more detailed documentation. I will try to explain the relevant content in a simple and understandable way.
 
-### [框架基础介绍](https://github.com/xiexx-game/xsf/wiki/%E6%A1%86%E6%9E%B6%E7%BB%93%E6%9E%84%E8%AF%B4%E6%98%8E)
+### [框架结构说明](https://github.com/xiexx-game/xsf/wiki/%E6%A1%86%E6%9E%B6%E7%BB%93%E6%9E%84%E8%AF%B4%E6%98%8E)
 
 ### 客户端文档 Client Docs
 - [单例的封装(Singletons)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E5%8D%95%E4%BE%8B%E7%9A%84%E5%B0%81%E8%A3%85(Singletons))
