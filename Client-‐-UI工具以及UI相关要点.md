@@ -67,6 +67,7 @@
 
 ### UI管理
    - Assets/XSF/UI/XSFUI.cs 文件中封装了一个基础的UI管理框架，仅仅是按照打开前后来控制UI的层级，你可以根据项目实际需要进行扩展
+   - 当然，在有需要的时候，你也可以重写UIBase中的SortingLayerName来根据Layer调整UI层级关系
 
 
 
