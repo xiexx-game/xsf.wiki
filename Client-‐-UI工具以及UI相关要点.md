@@ -31,10 +31,10 @@
 - 工具按钮
   - 在Scene视图下，左侧有三个按钮
      - Export 导出UI预制体到Assets/UI/Prefabs目录下，该目录默认是Addressable的组
-     - Add Export Node 导出UI节点
+     - Add Export Node 添加需要导出的UI节点
      - Open Main Scene 快速打开主场景Assets/Scenes/Main.unity
 
-# Add Export Node 导出UI节点
+# 导出UI节点
 - 当你选中左侧一个UI节点，点击Add Export Node后，工具会在该节点上添加一个UI Export Node脚本，当点击Export按钮后，会自动根据这个脚本的设置参数生成UI代码
     
    <img width="639" alt="image" src="https://github.com/xiexx-game/xsf/assets/6269569/ae9a0a6b-ae22-4106-8d57-9ecd9d92791e">
