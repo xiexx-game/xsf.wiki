@@ -35,6 +35,8 @@ Here is a more detailed documentation. I will try to explain the relevant conten
 
 ### [框架结构说明](https://github.com/xiexx-game/xsf/wiki/%E6%A1%86%E6%9E%B6%E7%BB%93%E6%9E%84%E8%AF%B4%E6%98%8E)
 
+### [配置以及配置工具](https://github.com/xiexx-game/xsf/wiki/%E9%85%8D%E7%BD%AE%E4%BB%A5%E5%8F%8A%E9%85%8D%E7%BD%AE%E5%B7%A5%E5%85%B7)
+
 ### 客户端文档 Client Docs
 - [单例的封装(Singletons)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E5%8D%95%E4%BE%8B%E7%9A%84%E5%B0%81%E8%A3%85(Singletons))
 - [无锁队列(Lockless queue)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E6%97%A0%E9%94%81%E9%98%9F%E5%88%97(Lockless-queue))
