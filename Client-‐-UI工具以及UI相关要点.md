@@ -8,7 +8,7 @@
    <img width="625" alt="image" src="https://github.com/xiexx-game/xsf/assets/6269569/4878fe43-3ea7-4a38-b8d6-13c8e673da43">
 
   - 首先是采用了UGUI的相机模式，默认使用的是正交相机
-  - 设计分辨率默认是1920 x 1080，美术的设计可以在这个分辨率下作图
+  - 设计分辨率默认是1920 x 1080，美术的设计可以在这个分辨率下作图，当然你也可以根据项目实际需求进行修改
   - 缩放模式使用的是Expand，这样的好处是，不管在16:9还是在2:1下都是不错的选择，唯独在4:3下有一些界面需要拉高才能铺满整个屏幕。
    <img width="400" alt="image" src="https://github.com/xiexx-game/xsf/assets/6269569/4a77b860-8148-4292-bde5-d1a835b821e4">
    <img width="400" alt="image" src="https://github.com/xiexx-game/xsf/assets/6269569/e8c79239-f399-467e-8e9e-70ecc8d8beac">
