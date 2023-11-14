@@ -62,8 +62,8 @@
      - OnClose() UI关闭时被调用
      - OnRefresh(uint nFreshID, object data) UI刷新事件
      - OnUpdate() 逐帧更新
-  - UI中我采用了一个Refresh异步刷新机制，就是说每个UI的更新都是自己控制，外部刷新UI，只能通过调用UIBase的Refresh(uint nRefreshID, object data)函数来通知UI刷新，这是异步的。UI收到事件后，会在下一帧调用UI的Refresh函数
-  - Assets/Scripts/UI/UIRefreshID.cs文件中定义了所有刷新事件ID
+  - UI中我采用了一个Refresh异步刷新机制，就是说每个UI的更新都是自己控制，外部刷新UI，只能通过调用UIBase的Refresh(uint nRefreshID, object data)函数来通知UI刷新，这是异步的。UI收到事件后，会在下一帧调用UI的OnRefresh函数
+  - Assets/Scripts/UI/UIRefreshID.cs文件中定义了所有刷新事件ID，你可以根据需要进行扩展
 
 ### UI管理
    - Assets/XSF/UI/XSFUI.cs 文件中封装了一个基础的UI管理框架，仅仅是按照打开前后来控制UI的层级，你可以根据项目实际需要进行扩展
