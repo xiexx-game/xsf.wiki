@@ -46,3 +46,4 @@ Here is a more detailed documentation. I will try to explain the relevant conten
 - [资源管理(Assets Management)](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86(Assets-Management))
 - [UI工具以及UI相关要点](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-UI%E5%B7%A5%E5%85%B7%E4%BB%A5%E5%8F%8AUI%E7%9B%B8%E5%85%B3%E8%A6%81%E7%82%B9)
 - [本地化](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E6%9C%AC%E5%9C%B0%E5%8C%96)
+- [常用组件说明](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E5%B8%B8%E7%94%A8%E7%BB%84%E4%BB%B6%E8%AF%B4%E6%98%8E)
