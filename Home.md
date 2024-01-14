@@ -49,3 +49,4 @@ Here is a more detailed documentation. I will try to explain the relevant conten
 - [常用组件说明](https://github.com/xiexx-game/xsf/wiki/Client-%E2%80%90-%E5%B8%B8%E7%94%A8%E7%BB%84%E4%BB%B6%E8%AF%B4%E6%98%8E)
 
 ### 服务端文档 Server Docs
+- [服务器基础概述](https://github.com/xiexx-game/xsf/wiki/Server-%E2%80%90-%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E6%A6%82%E8%BF%B0)
