@@ -53,3 +53,4 @@ Here is a more detailed documentation. I will try to explain the relevant conten
 ### 服务端文档 Server Docs
 - [服务器基础概述](https://github.com/xiexx-game/xsf/wiki/Server-%E2%80%90-%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E6%A6%82%E8%BF%B0)
 - [单个服务器节点开关服流程](https://github.com/xiexx-game/xsf/wiki/Server-%E2%80%90-%E5%8D%95%E4%B8%AA%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%8A%82%E7%82%B9%E5%BC%80%E5%85%B3%E6%9C%8D%E6%B5%81%E7%A8%8B)
+- [中心服服务器发现](https://github.com/xiexx-game/xsf/wiki/Server-%E2%80%90-%E4%B8%AD%E5%BF%83%E6%9C%8D%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%8F%91%E7%8E%B0)
