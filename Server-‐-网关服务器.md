@@ -21,3 +21,4 @@ namespace XSF
 ```
 从ClientID的结构可以看出，它是一种简单的雪花算法的运用。占32位，所以很容易转成一个uint整形。而内部服务器需要发送消息给客户端时，可以通过这个整形转成struct，就知道玩家在哪个网关上了。
 - 对于GateAcceptor和Gate，都是使用的数组，这样查询和访问会更高效。GateAcceptor封装了一系列接口，可以方便内部服务器操作网关上的Client对象，比如发送消息，断开连接等。具体请参看server/GateAcceptor/IGateAcceptor.cs
+- 需要注意的是，目前网关上的实现是网关并没有拆包，而是直接把客户端的协议二进制数据转给了内部服务器，这样做的目的是更高效。还有就是你也可以根据需要进行解包器的扩展。具体参考：server/XSF/Net/ClientPakcer.cs
